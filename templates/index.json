@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "image_banner": {
@@ -6,14 +15,21 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Browse our latest products",
+            "heading": "The Gift Guide",
             "heading_size": "h0"
+          }
+        },
+        "text_eGVThf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Discover Joy: Your Ultimate Holiday Gift Destination.</p><p> Explore our curated selection and find the perfect gifts to delight your loved ones this holiday season.</p>",
+            "text_style": "body"
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Shop all",
+            "button_label_1": "Shop Now",
             "button_link_1": "shopify://collections/all",
             "button_style_secondary_1": true,
             "button_label_2": "",
@@ -24,52 +40,115 @@
       },
       "block_order": [
         "heading",
+        "text_eGVThf",
         "button"
       ],
       "settings": {
-        "image_overlay_opacity": 40,
-        "image_height": "large",
-        "desktop_content_position": "bottom-center",
-        "show_text_box": false,
+        "image": "shopify://shop_images/Frame.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
         "image_behavior": "none",
-        "desktop_content_alignment": "center",
-        "color_scheme": "scheme-3",
+        "desktop_content_position": "bottom-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": true,
+        "color_scheme": "scheme-1",
+        "stack_images_on_mobile": true,
         "mobile_content_alignment": "center",
-        "stack_images_on_mobile": false,
-        "show_text_below": false
+        "show_text_below": true
       }
     },
-    "featured_collection": {
-      "type": "featured-collection",
+    "rich_text_zhBehr": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Wyjgxi": {
+          "type": "text",
+          "settings": {
+            "text": "<p>SUSTAINABLE, ETHICALLY MADE CLOTHES IN SIZES XXS TO 6XL</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Wyjgxi"
+      ],
+      "name": "t:sections.rich-text.presets.name",
       "settings": {
-        "title": "Featured products",
-        "heading_size": "h2",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "collection": "all",
-        "products_to_show": 8,
-        "columns_desktop": 4,
-        "color_scheme": "scheme-1",
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "padding_top": 44,
-        "padding_bottom": 36
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "product_grid_view_w4XUmN": {
+      "type": "product-grid-view",
+      "blocks": {
+        "product_Bctfrd": {
+          "type": "product",
+          "settings": {
+            "product": "black-leather-bag",
+            "top": 49,
+            "left": 53
+          }
+        },
+        "product_XCgDRA": {
+          "type": "product",
+          "settings": {
+            "product": "blue-silk-tuxedo",
+            "top": 45,
+            "left": 69
+          }
+        },
+        "product_qMeeJB": {
+          "type": "product",
+          "settings": {
+            "product": "chequered-red-shirt",
+            "top": 15,
+            "left": 54
+          }
+        },
+        "product_TT6qi4": {
+          "type": "product",
+          "settings": {
+            "product": "classic-leather-jacket",
+            "top": 14,
+            "left": 60
+          }
+        },
+        "product_r4PyrN": {
+          "type": "product",
+          "settings": {
+            "product": "classic-varsity-top",
+            "top": 21,
+            "left": 46
+          }
+        },
+        "product_YGLG77": {
+          "type": "product",
+          "settings": {
+            "product": "dark-denim-top",
+            "top": 33,
+            "left": 62
+          }
+        }
+      },
+      "block_order": [
+        "product_Bctfrd",
+        "product_XCgDRA",
+        "product_qMeeJB",
+        "product_TT6qi4",
+        "product_r4PyrN",
+        "product_YGLG77"
+      ],
+      "name": "Products grid",
+      "settings": {
+        "heading": "Tisso vison in the wild"
       }
     }
   },
   "order": [
     "image_banner",
-    "featured_collection"
+    "rich_text_zhBehr",
+    "product_grid_view_w4XUmN"
   ]
 }

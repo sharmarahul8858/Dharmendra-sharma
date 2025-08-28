@@ -27,6 +27,40 @@
   #Banner-{{ section.id }}::after {
     opacity: {{ section.settings.image_overlay_opacity | divided_by: 100.0 }};
   }
+  .banner__text.rte.body p {
+    margin: 0;
+  }
+  #Banner-{{ section.id }}  a.button.button--secondary {
+    color: #fff;
+    background: #000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .banner--mobile-bottom .banner__box {
+      max-width:55rem;;
+  }
+  @media(max-width:768px){
+   #Banner-{{ section.id }} .banner__media.media.scroll-trigger.animate--fade-in {
+      order: 2;
+    }
+    #Banner-{{ section.id }} .banner__content.banner__content--bottom-left.page-width.scroll-trigger.animate--slide-in {
+      order: 1;
+    }
+    #Banner-{{ section.id }} .banner__text.rte.body p:nth-of-type(2) {
+      display: none;
+    }
+    .banner--mobile-bottom .banner__box {
+        padding: 1rem 2.5rem;
+    }
+    #Banner-{{ section.id }}  a.button.button--secondary{
+      position: absolute;
+      left: 50%;
+      transform: translate(-50%);
+      bottom: -130%;
+    }
+  }
 {%- endstyle -%}
 
 {%- liquid
@@ -128,7 +162,7 @@
             </h2>
           {%- when 'text' -%}
             <div class="banner__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
-              <p>{{ block.settings.text }}</p>
+              {{ block.settings.text }}
             </div>
           {%- when 'buttons' -%}
             <div
@@ -144,7 +178,12 @@
                   {% endif %}
                   class="button{% if block.settings.button_style_secondary_1 %} button--secondary{% else %} button--primary{% endif %}"
                 >
-                  {{- block.settings.button_label_1 | escape -}}
+                  <span>
+                    {{- block.settings.button_label_1 | escape -}}
+                  </span>
+                  <svg width="20" height="12" viewBox="0 0 31 12" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+                  <path fill="#fff" d="M1.36377 4.80469L0.61377 4.80469L0.613769 6.30469L1.36377 6.30469L1.36377 4.80469ZM30.184 6.08502C30.4768 5.79213 30.4768 5.31725 30.184 5.02436L25.411 0.251388C25.1181 -0.0415052 24.6432 -0.0415052 24.3503 0.251388C24.0574 0.544282 24.0574 1.01916 24.3503 1.31205L28.593 5.55469L24.3503 9.79733C24.0574 10.0902 24.0574 10.5651 24.3503 10.858C24.6432 11.1509 25.1181 11.1509 25.411 10.858L30.184 6.08502ZM1.36377 6.30469L29.6536 6.30469L29.6536 4.80469L1.36377 4.80469L1.36377 6.30469Z" fill="black"/>
+                  </svg>
                 </a>
               {%- endif -%}
               {%- if block.settings.button_label_2 != blank -%}
@@ -408,7 +447,7 @@
       "limit": 1,
       "settings": [
         {
-          "type": "inline_richtext",
+          "type": "richtext",
           "id": "text",
           "default": "t:sections.image-banner.blocks.text.settings.text.default",
           "label": "t:sections.image-banner.blocks.text.settings.text.label"
